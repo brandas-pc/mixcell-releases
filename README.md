@@ -1,7 +1,6 @@
 # Mixcell OS — Official Releases & Auto-Update Channel
 
 [![Latest Release](https://img.shields.io/github/v/release/brandas-pc/mixcell-releases?label=release&color=dc2626)](https://github.com/brandas-pc/mixcell-releases/releases/latest)
-[![Total Downloads](https://img.shields.io/github/downloads/brandas-pc/mixcell-releases/total?label=downloads&color=2563eb)](https://github.com/brandas-pc/mixcell-releases/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6.svg)](https://github.com/brandas-pc/mixcell-releases/releases/latest)
 [![Updates](https://img.shields.io/badge/updates-electron--updater-47848F.svg)](#how-automatic-updates-work)
 [![Storage](https://img.shields.io/badge/storage-SQLite%20Local--First-003B57.svg)](#data-persistence--backups)
