@@ -23,8 +23,8 @@ Go to **[GitHub Releases (Latest)](https://github.com/brandas-pc/mixcell-release
 | :--- | :--- | :---: | :--- |
 | **`Mixcell-OS-Setup-<version>.exe`** | **Recommended (Store Counter PC)** | **Yes** | Per-user Windows NSIS installer. Creates Desktop & Start Menu shortcuts and receives automatic in-app updates. |
 | **`Mixcell-OS-Portable-<version>.exe`** | Testing / USB / Ad-hoc | No | Zero-install standalone executable. Runs directly without modifying shortcuts or Windows installer registry. |
-| **`latest.yml`** | `electron-updater` | — | Release metadata and SHA-512 checksums consumed automatically by installed clients. |
-| **`Mixcell-OS-Setup-<version>.exe.blockmap`** | `electron-updater` | — | Differential update map enabling faster incremental downloads between versions. |
+
+> *Other files listed in the release (`latest.yml` and `*.blockmap`) are internal auto-update metadata used by `electron-updater` for version checks, SHA-512 verification, and faster differential downloads — end users do not need to download them.*
 
 ### How Automatic Updates Work
 
@@ -84,8 +84,8 @@ Acesse **[Releases no GitHub (Última Versão)](https://github.com/brandas-pc/mi
 | :--- | :--- | :---: | :--- |
 | **`Mixcell-OS-Setup-<versão>.exe`** | **Recomendado (Computador da Loja)** | **Sim** | Instalador padrão do Windows. Cria atalho na Área de Trabalho e atualiza automaticamente dentro do app. |
 | **`Mixcell-OS-Portable-<versão>.exe`** | Testes / Uso avulso | Não | Executável portátil sem instalação (não recebe atualizações automáticas). |
-| **`latest.yml`** | Uso interno do app | — | Manifesto com a versão mais recente e hash SHA-512 de verificação. |
-| **`Mixcell-OS-Setup-<versão>.exe.blockmap`** | Uso interno do app | — | Mapa de blocos para downloads diferenciais mais rápidos entre versões. |
+
+> *Os demais arquivos listados na release (`latest.yml` e `*.blockmap`) são metadados técnicos usados internamente pelo atualizador automático para checar versões, validar integridade (SHA-512) e baixar apenas as partes alteradas — não precisam ser baixados manualmente.*
 
 ### Como Instalar no Windows (1ª Vez)
 
